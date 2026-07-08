@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql
+    container_name: IDI
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: Olivas031523
+      MYSQL_DATABASE: IDI_NEW
+      MYSQL_USER: Olivas031523
+      MYSQL_PASSWORD: Olivas031523
+    ports:
+      - 3306:3306
+    volumes:
+      - ./db/:/docker-entrypoint-initdb.d/
